@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**shanto02022012/shanto02022012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shafiqul 👋
 
-Here are some ideas to get you started:
+### Aspiring Frontend Developer from Bangladesh
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning web development and building responsive, user-friendly websites using HTML, CSS and JavaScript.
+
+## 🛠️ Skills
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- GitHub
+- Netlify
+
+## 🚀 My Projects
+
+### 1. Personal Portfolio
+My personal portfolio website.
+
+[Live Website](https://shafiqul-portfolio2027.netlify.app/) |
+[Source Code](https://github.com/shanto02022012/shafiqul-portfolio)
+
+### 2. The Orange Plate
+A modern restaurant website.
+
+[Live Website](https://the-orange-plate.netlify.app/) |
+[Source Code](https://github.com/shanto02022012/the-orange-plate)
+
+### 3. EduSchool
+An educational website.
+
+[Live Website](https://eduschoolwebsite.netlify.app/) |
+[Source Code](https://github.com/shanto02022012/eduschool-website)
+
+## 📫 Connect With Me
+
+- GitHub: [@shanto02022012](https://github.com/shanto02022012)
+- Portfolio: [Visit Website](https://shafiqul-portfolio2027.netlify.app/)
+
+---
+*Learning, building and improving every day.*
